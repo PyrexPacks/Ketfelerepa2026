@@ -2,7 +2,7 @@
 
 - C#
 
-**Feladat:** [Kétféle répa – 23. forduló, 2. feladat (PDF)](https://archivum.versenyportal.hu/zsako/2026/zsako23-fordulo2.pdf)
+**Feladat:** [Zsakó 2026 - Kétféle répa – 2. forduló, 1. feladat (PDF)](https://archivum.versenyportal.hu/zsako/2026/zsako23-fordulo2.pdf)
 
 | Erőforrás | Komplexitás |
 |---|---|
