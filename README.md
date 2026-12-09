@@ -1,4 +1,4 @@
-# Kétféle répa – ZsáKó 2026
+# Kétféle répa – Zsakó 2026
 
 - C#
 
